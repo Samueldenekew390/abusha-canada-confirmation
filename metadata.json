@@ -1,0 +1,6 @@
+{
+  "name": "Canada Application Status Portal",
+  "description": "Independent Canada-inspired application status demonstration platform built with pure HTML5, CSS3, vanilla JavaScript, and Supabase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

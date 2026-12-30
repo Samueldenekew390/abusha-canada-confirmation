@@ -1,0 +1,770 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Canada Application Status Portal — Independent Demonstration Platform</title>
+  <meta
+    name="description"
+    content="Independent Canada-inspired application status demonstration platform built with HTML5, CSS3, vanilla JavaScript, and Supabase. Not an official Government of Canada website."
+  />
+  <meta property="og:title" content="Canada Application Status Portal" />
+  <meta
+    property="og:description"
+    content="Explore Canada and view demonstration application status records powered by Supabase."
+  />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <!-- Navigation Bar (Clean 3-Zone Contract, Zero Admin Controls) -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-container">
+      <a href="#home" class="brand-link" aria-label="Canada Portal Home">
+        <svg class="flag-icon-nav" viewBox="0 0 64 32" aria-hidden="true">
+          <rect x="0" y="0" width="16" height="32" fill="#D80621"></rect>
+          <rect x="16" y="0" width="32" height="32" fill="#FFFFFF"></rect>
+          <rect x="48" y="0" width="16" height="32" fill="#D80621"></rect>
+          <path
+            fill="#D80621"
+            d="M32 5.2L30.2 9.4l-1.9-.9.8 5.2-3.4-2.9-.8 1.5-2.7-.8.9 2.9-1.2.8 4.2 3.4-.5 1.5 5.4-.5-.3 5.2h1.6l-.3-5.2 5.4.5-.5-1.5 4.2-3.4-1.2-.8.9-2.9-2.7.8-.8-1.5-3.4 2.9.8-5.2-1.9.9L32 5.2z"
+          ></path>
+        </svg>
+        <span class="brand-wordmark">Canada Portal</span>
+      </a>
+
+      <nav class="primary-nav" id="primaryNav" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#about" class="nav-link">About Canada</a>
+        <a href="#cities" class="nav-link">Canadian Cities</a>
+        <a href="#status" class="nav-link">Application Status</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#status" class="btn btn-primary btn-sm nav-cta">View Records</a>
+        <button
+          type="button"
+          class="mobile-menu-toggle"
+          id="mobileMenuToggle"
+          aria-expanded="false"
+          aria-controls="primaryNav"
+          aria-label="Toggle navigation menu"
+        >
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+      <div class="hero-media">
+        <img
+          src="/src/assets/images/hero_canada_landscape_1798623894497.jpg"
+          alt="Moraine Lake and the snow-capped Canadian Rockies in Banff National Park at golden hour"
+          class="hero-bg-image"
+          referrerpolicy="no-referrer"
+        />
+        <div class="hero-scrim" aria-hidden="true"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-flag-display">
+          <svg class="hero-flag-svg" viewBox="0 0 64 32" role="img" aria-label="Flag of Canada">
+            <rect x="0" y="0" width="16" height="32" fill="#D80621"></rect>
+            <rect x="16" y="0" width="32" height="32" fill="#FFFFFF"></rect>
+            <rect x="48" y="0" width="16" height="32" fill="#D80621"></rect>
+            <path
+              fill="#D80621"
+              d="M32 5.2L30.2 9.4l-1.9-.9.8 5.2-3.4-2.9-.8 1.5-2.7-.8.9 2.9-1.2.8 4.2 3.4-.5 1.5 5.4-.5-.3 5.2h1.6l-.3-5.2 5.4.5-.5-1.5 4.2-3.4-1.2-.8.9-2.9-2.7.8-.8-1.5-3.4 2.9.8-5.2-1.9.9L32 5.2z"
+            ></path>
+          </svg>
+        </div>
+
+        <h1 class="hero-title">WELCOME TO CANADA</h1>
+        <p class="hero-subtitle">
+          Explore Canada and access your application demonstration records.
+        </p>
+
+        <div class="hero-cta-group">
+          <a href="#about" class="btn btn-secondary-light">EXPLORE CANADA</a>
+          <a href="#status" class="btn btn-primary">VIEW APPLICATION STATUS</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Canada Section -->
+    <section id="about" class="section about-section">
+      <div class="container">
+        <div class="about-lead-grid">
+          <div class="about-lead-text">
+            <p class="section-eyebrow">Discover Canada</p>
+            <h2 class="section-title">A vast nation shaped by opportunity, culture, and community</h2>
+            <p class="section-description">
+              Spanning ten provinces and three territories from the Atlantic to the Pacific and Arctic oceans, Canada brings together natural beauty, strong public institutions, and welcoming urban hubs across every region.
+            </p>
+            <p class="section-note">
+              Informational overview curated for visitors exploring this independent demonstration portal.
+            </p>
+          </div>
+          <figure class="about-feature-media">
+            <div class="image-frame">
+              <img
+                src="/src/assets/images/about_canada_society_1798623894006.jpg"
+                alt="Canadian university courtyard and civic plaza framed by heritage limestone buildings and autumn maple trees"
+                class="cover-image"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              />
+            </div>
+            <figcaption class="figure-caption">
+              Higher education and civic life across Canada’s metropolitan campuses during autumn.
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-item">
+            <span class="pillar-index">01</span>
+            <h3 class="pillar-title">Geography</h3>
+            <p class="pillar-copy">
+              The world’s second-largest country by land area, encompassing the Rocky Mountains, the Great Lakes, vast boreal forests, prairie plains, and three ocean coastlines.
+            </p>
+          </article>
+
+          <article class="pillar-item">
+            <span class="pillar-index">02</span>
+            <h3 class="pillar-title">Education</h3>
+            <p class="pillar-copy">
+              Publicly funded primary and secondary schools paired with globally recognized research universities, polytechnic institutes, and community colleges.
+            </p>
+          </article>
+
+          <article class="pillar-item">
+            <span class="pillar-index">03</span>
+            <h3 class="pillar-title">Culture</h3>
+            <p class="pillar-copy">
+              Bilingual English and French heritage alongside rich Indigenous traditions, contemporary film, visual arts, literature, and four-season public festivals.
+            </p>
+          </article>
+
+          <article class="pillar-item">
+            <span class="pillar-index">04</span>
+            <h3 class="pillar-title">Economy</h3>
+            <p class="pillar-copy">
+              A diversified G7 economy anchored by financial services, technology corridors, clean energy, aerospace, advanced manufacturing, agriculture, and natural resources.
+            </p>
+          </article>
+
+          <article class="pillar-item">
+            <span class="pillar-index">05</span>
+            <h3 class="pillar-title">Healthcare</h3>
+            <p class="pillar-copy">
+              A universal, publicly administered healthcare network managed at the provincial and territorial levels to support residents with medically necessary care.
+            </p>
+          </article>
+
+          <article class="pillar-item">
+            <span class="pillar-index">06</span>
+            <h3 class="pillar-title">Lifestyle</h3>
+            <p class="pillar-copy">
+              Clean, walkable cities balanced by immediate access to national parks, cycling corridors, community recreation centres, and safe residential neighbourhoods.
+            </p>
+          </article>
+
+          <article class="pillar-item">
+            <span class="pillar-index">07</span>
+            <h3 class="pillar-title">Employment Opportunities</h3>
+            <p class="pillar-copy">
+              Demand across skilled trades, software engineering, healthcare professions, logistics, education, and green infrastructure in both major metros and regional hubs.
+            </p>
+          </article>
+
+          <article class="pillar-item">
+            <span class="pillar-index">08</span>
+            <h3 class="pillar-title">Multicultural Society</h3>
+            <p class="pillar-copy">
+              Communities across Canada celebrate languages, cuisines, and civic contributions from every continent, fostering inclusive neighbourhoods and workplaces.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Canadian Cities Section (8 Cities) -->
+    <section id="cities" class="section cities-section">
+      <div class="container">
+        <div class="section-header-split">
+          <div>
+            <p class="section-eyebrow">Regional Profiles</p>
+            <h2 class="section-title">Eight iconic Canadian cities</h2>
+          </div>
+          <p class="section-header-aside">
+            Explore defining metropolitan centres from British Columbia to Quebec, each offering distinct architecture, climate, and local industry.
+          </p>
+        </div>
+
+        <div class="cities-grid">
+          <!-- 1. Toronto -->
+          <article class="city-card">
+            <div class="city-media">
+              <img
+                src="/src/assets/images/city_toronto_1798623894443.jpg"
+                alt="Toronto skyline with the CN Tower reflecting across Lake Ontario at dusk"
+                class="cover-image"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              />
+            </div>
+            <div class="city-body">
+              <div class="city-meta">Ontario · Financial &amp; Tech Hub</div>
+              <h3 class="city-name">Toronto</h3>
+              <p class="city-copy">
+                Canada’s largest city sits on the northern shore of Lake Ontario, uniting global finance, software innovation, theatre, and remarkably diverse neighbourhoods.
+              </p>
+            </div>
+          </article>
+
+          <!-- 2. Vancouver -->
+          <article class="city-card">
+            <div class="city-media">
+              <img
+                src="/src/assets/images/city_vancouver_1798623894586.jpg"
+                alt="Vancouver Coal Harbour skyline framed by evergreen trees and snow-capped Coast Mountains"
+                class="cover-image"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              />
+            </div>
+            <div class="city-body">
+              <div class="city-meta">British Columbia · Pacific Gateway</div>
+              <h3 class="city-name">Vancouver</h3>
+              <p class="city-copy">
+                Nestled between coastal rainforests and ocean inlets, Vancouver pairs a mild maritime climate with film production, digital design, and year-round outdoor living.
+              </p>
+            </div>
+          </article>
+
+          <!-- 3. Montreal -->
+          <article class="city-card">
+            <div class="city-media">
+              <img
+                src="/src/assets/images/city_montreal_1798623895206.jpg"
+                alt="Old Montreal cobblestone street with historic stone buildings and golden afternoon light"
+                class="cover-image"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              />
+            </div>
+            <div class="city-body">
+              <div class="city-meta">Quebec · Bilingual Cultural Capital</div>
+              <h3 class="city-name">Montreal</h3>
+              <p class="city-copy">
+                Blending historic European stone districts with leading AI research labs, aerospace firms, and renowned culinary and music festivals on the Saint Lawrence River.
+              </p>
+            </div>
+          </article>
+
+          <!-- 4. Ottawa -->
+          <article class="city-card">
+            <div class="city-media">
+              <img
+                src="/src/assets/images/city_ottawa_1798623895350.jpg"
+                alt="Ottawa Parliament Hill neo-Gothic spires overlooking the Rideau Canal in autumn"
+                class="cover-image"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              />
+            </div>
+            <div class="city-body">
+              <div class="city-meta">Ontario · National Capital</div>
+              <h3 class="city-name">Ottawa</h3>
+              <p class="city-copy">
+                Home to Parliament Hill, national museums, and the historic Rideau Canal, Ottawa balances public administration with a thriving research and telecommunications corridor.
+              </p>
+            </div>
+          </article>
+
+          <!-- 5. Calgary (Architectural Vector Landscape Illustration) -->
+          <article class="city-card">
+            <div class="city-media city-illustration city-calgary" role="img" aria-label="Illustrated twilight silhouette of Calgary Tower and the Rocky Mountains">
+              <svg viewBox="0 0 400 280" preserveAspectRatio="xMidYMid slice" class="city-svg">
+                <defs>
+                  <linearGradient id="skyCalgary" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#10243A" />
+                    <stop offset="65%" stop-color="#27476A" />
+                    <stop offset="100%" stop-color="#B85F5A" />
+                  </linearGradient>
+                </defs>
+                <rect width="400" height="280" fill="url(#skyCalgary)" />
+                <polygon points="0,210 65,125 130,185 190,108 260,175 325,118 400,180 400,280 0,280" fill="#18324D" opacity="0.65" />
+                <polygon points="0,225 45,155 110,200 175,140 245,195 315,148 400,205 400,280 0,280" fill="#132940" />
+                <!-- Downtown skyline + Calgary Tower -->
+                <rect x="65" y="182" width="22" height="98" fill="#0B1928" />
+                <rect x="94" y="156" width="28" height="124" fill="#0D1E30" />
+                <rect x="130" y="170" width="20" height="110" fill="#0A1724" />
+                <!-- Calgary Tower -->
+                <rect x="195" y="110" width="10" height="170" fill="#0A1724" />
+                <rect x="184" y="102" width="32" height="10" rx="2" fill="#0A1724" />
+                <rect x="187" y="96" width="26" height="5" fill="#D80621" />
+                <line x1="200" y1="68" x2="200" y2="96" stroke="#E2E7EE" stroke-width="2" />
+                <rect x="232" y="148" width="30" height="132" fill="#0D1E30" />
+                <rect x="270" y="176" width="24" height="104" fill="#0B1928" />
+                <rect x="302" y="164" width="28" height="116" fill="#0A1724" />
+                <rect x="0" y="242" width="400" height="38" fill="#08131F" />
+                <line x1="0" y1="246" x2="400" y2="246" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1" />
+              </svg>
+              <span class="city-illustration-caption">Bow River · Rocky Mountain Foothills</span>
+            </div>
+            <div class="city-body">
+              <div class="city-meta">Alberta · Energy &amp; Enterprise</div>
+              <h3 class="city-name">Calgary</h3>
+              <p class="city-copy">
+                Positioned along the Bow River beneath the Rocky Mountain foothills, Calgary combines sunny skies, expanding renewable energy ventures, and direct access to Banff.
+              </p>
+            </div>
+          </article>
+
+          <!-- 6. Edmonton (Architectural Vector Landscape Illustration) -->
+          <article class="city-card">
+            <div class="city-media city-illustration city-edmonton" role="img" aria-label="Illustrated twilight silhouette of Edmonton River Valley and High Level Bridge">
+              <svg viewBox="0 0 400 280" preserveAspectRatio="xMidYMid slice" class="city-svg">
+                <defs>
+                  <linearGradient id="skyEdmonton" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#0E2133" />
+                    <stop offset="55%" stop-color="#1E4B5F" />
+                    <stop offset="100%" stop-color="#699B9C" />
+                  </linearGradient>
+                </defs>
+                <rect width="400" height="280" fill="url(#skyEdmonton)" />
+                <path d="M0 198 Q100 170 200 195 T400 185 L400 280 L0 280 Z" fill="#173847" />
+                <!-- Skyline -->
+                <rect x="120" y="132" width="24" height="72" fill="#0C1C29" />
+                <rect x="150" y="114" width="32" height="90" fill="#0A1824" />
+                <polygon points="150,114 166,102 182,114" fill="#0A1824" />
+                <rect x="190" y="128" width="26" height="76" fill="#0D202F" />
+                <rect x="224" y="142" width="28" height="62" fill="#0A1824" />
+                <rect x="260" y="150" width="20" height="54" fill="#0C1C29" />
+                <!-- High Level Bridge -->
+                <rect x="0" y="188" width="400" height="8" fill="#07121C" />
+                <rect x="0" y="206" width="400" height="4" fill="#07121C" />
+                <rect x="52" y="196" width="12" height="46" fill="#07121C" />
+                <rect x="128" y="196" width="12" height="46" fill="#07121C" />
+                <rect x="204" y="196" width="12" height="46" fill="#07121C" />
+                <rect x="280" y="196" width="12" height="46" fill="#07121C" />
+                <rect x="356" y="196" width="12" height="46" fill="#07121C" />
+                <!-- River -->
+                <rect x="0" y="236" width="400" height="44" fill="#102938" />
+                <path d="M20 250 H115 M160 258 H290 M85 268 H215" stroke="#A7D4D2" stroke-opacity="0.28" stroke-width="1.5" />
+              </svg>
+              <span class="city-illustration-caption">North Saskatchewan River Valley</span>
+            </div>
+            <div class="city-body">
+              <div class="city-meta">Alberta · Innovation &amp; River Valley</div>
+              <h3 class="city-name">Edmonton</h3>
+              <p class="city-copy">
+                Known for North America’s largest stretch of urban parkland, Edmonton anchors Alberta’s capital institutions, university research, and year-round arts festivals.
+              </p>
+            </div>
+          </article>
+
+          <!-- 7. Quebec City (Architectural Vector Landscape Illustration) -->
+          <article class="city-card">
+            <div class="city-media city-illustration city-quebec" role="img" aria-label="Illustrated evening silhouette of Quebec City skyline and Château turrets">
+              <svg viewBox="0 0 400 280" preserveAspectRatio="xMidYMid slice" class="city-svg">
+                <defs>
+                  <linearGradient id="skyQuebec" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#172338" />
+                    <stop offset="60%" stop-color="#4A3F55" />
+                    <stop offset="100%" stop-color="#C2846E" />
+                  </linearGradient>
+                </defs>
+                <rect width="400" height="280" fill="url(#skyQuebec)" />
+                <path d="M0 202 L400 184 L400 280 L0 280 Z" fill="#1E2B3E" />
+                <!-- Château-style heritage silhouette -->
+                <rect x="112" y="142" width="166" height="58" fill="#111C2D" />
+                <polygon points="112,142 132,102 152,142" fill="#111C2D" />
+                <polygon points="178,142 198,84 218,142" fill="#111C2D" />
+                <rect x="184" y="114" width="28" height="28" fill="#111C2D" />
+                <polygon points="244,142 262,108 280,142" fill="#111C2D" />
+                <polygon points="198,84 198,64" stroke="#E8C9B5" stroke-width="1.5" />
+                <!-- Old roof gables -->
+                <rect x="34" y="170" width="70" height="34" fill="#0E1726" />
+                <polygon points="34,170 69,148 104,170" fill="#0E1726" />
+                <rect x="286" y="166" width="80" height="34" fill="#0E1726" />
+                <polygon points="286,166 326,144 366,166" fill="#0E1726" />
+                <!-- Saint Lawrence -->
+                <rect x="0" y="226" width="400" height="54" fill="#0E1B2B" />
+                <path d="M30 242 H170 M210 252 H355 M100 264 H270" stroke="#F3CBB4" stroke-opacity="0.22" stroke-width="1.5" />
+              </svg>
+              <span class="city-illustration-caption">Old Quebec · Saint Lawrence River</span>
+            </div>
+            <div class="city-body">
+              <div class="city-meta">Quebec · Historic Heritage Centre</div>
+              <h3 class="city-name">Quebec City</h3>
+              <p class="city-copy">
+                Fortified stone walls, steep cobblestone lanes, and centuries-old French-Canadian architecture overlook the Saint Lawrence River with a strong focus on life sciences and tourism.
+              </p>
+            </div>
+          </article>
+
+          <!-- 8. Winnipeg (Architectural Vector Landscape Illustration) -->
+          <article class="city-card">
+            <div class="city-media city-illustration city-winnipeg" role="img" aria-label="Illustrated dusk silhouette of Winnipeg spire and prairie horizon">
+              <svg viewBox="0 0 400 280" preserveAspectRatio="xMidYMid slice" class="city-svg">
+                <defs>
+                  <linearGradient id="skyWinnipeg" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#10243A" />
+                    <stop offset="65%" stop-color="#29527A" />
+                    <stop offset="100%" stop-color="#D9A86C" />
+                  </linearGradient>
+                </defs>
+                <rect width="400" height="280" fill="url(#skyWinnipeg)" />
+                <rect x="0" y="206" width="400" height="74" fill="#12263A" />
+                <!-- Prairie skyline + sculpted glass tower spire -->
+                <rect x="52" y="172" width="28" height="44" fill="#0B1928" />
+                <rect x="88" y="154" width="26" height="62" fill="#0D1E30" />
+                <rect x="124" y="164" width="32" height="52" fill="#0A1724" />
+                <!-- Iconic angled spire silhouette -->
+                <polygon points="184,216 206,120 222,126 242,216" fill="#0A1724" />
+                <polygon points="206,120 214,74 222,126" fill="#1E3F60" />
+                <line x1="214" y1="74" x2="214" y2="216" stroke="#E2E7EE" stroke-opacity="0.22" stroke-width="1" />
+                <rect x="262" y="160" width="30" height="56" fill="#0D1E30" />
+                <rect x="300" y="176" width="26" height="40" fill="#0B1928" />
+                <rect x="334" y="168" width="24" height="48" fill="#0A1724" />
+                <!-- Red & Assiniboine confluence -->
+                <rect x="0" y="234" width="400" height="46" fill="#0A1826" />
+                <path d="M18 248 H155 M195 258 H345 M70 268 H240" stroke="#F0D09A" stroke-opacity="0.22" stroke-width="1.5" />
+              </svg>
+              <span class="city-illustration-caption">The Forks · Prairie Crossroads</span>
+            </div>
+            <div class="city-body">
+              <div class="city-meta">Manitoba · Cultural Crossroads</div>
+              <h3 class="city-name">Winnipeg</h3>
+              <p class="city-copy">
+                Located at the geographic heart of Canada where the Red and Assiniboine rivers meet, Winnipeg is celebrated for affordability, aerospace manufacturing, and performing arts.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PART 2: Public Application Status Records Section -->
+    <section id="status" class="section status-section">
+      <div class="container">
+        <div class="status-header">
+          <div>
+            <p class="section-eyebrow">Dynamic Supabase Records</p>
+            <h2 class="section-title">APPLICATION STATUS RECORDS</h2>
+            <p class="section-description">
+              View available applicant demonstration records and their current displayed status. Phone numbers and complete passport details remain strictly private and accessible only to authorized administrators.
+            </p>
+          </div>
+          <button type="button" class="btn btn-outline" id="refreshPublicRecordsBtn">
+            Refresh Records
+          </button>
+        </div>
+
+        <!-- Privacy Reminder Callout -->
+        <div class="privacy-notice-bar" role="note">
+          <svg class="inline-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <rect x="5" y="11" width="14" height="10" rx="2"></rect>
+            <path d="M8 11V8a4 4 0 0 1 8 0v3"></path>
+          </svg>
+          <span>
+            <strong>Privacy protection enforced by database security:</strong> Public visitors only see published demonstration records. Passport values are masked and phone numbers display as “Private Information.”
+          </span>
+        </div>
+
+        <!-- Search & Filter Toolbar -->
+        <div class="filter-toolbar" role="search" aria-label="Search and filter application records">
+          <div class="search-field-wrap">
+            <label for="applicantSearchInput" class="sr-only">Search by full name or reference number</label>
+            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"></circle>
+              <line x1="20" y1="20" x2="16.2" y2="16.2"></line>
+            </svg>
+            <input
+              type="search"
+              id="applicantSearchInput"
+              class="search-input"
+              placeholder="Search by full name or reference number…"
+              autocomplete="off"
+            />
+            <button type="button" class="clear-search-btn" id="clearSearchBtn" aria-label="Clear search" hidden>
+              ×
+            </button>
+          </div>
+
+          <div class="status-filter-tabs" role="tablist" aria-label="Filter by application status">
+            <button type="button" class="filter-tab active" role="tab" aria-selected="true" data-filter="all">
+              All (<span id="countAll" class="tabular-num">0</span>)
+            </button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="confirmed">
+              Confirmed (<span id="countConfirmed" class="tabular-num">0</span>)
+            </button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="pending">
+              Pending (<span id="countPending" class="tabular-num">0</span>)
+            </button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="rejected">
+              Rejected (<span id="countRejected" class="tabular-num">0</span>)
+            </button>
+          </div>
+        </div>
+
+        <!-- Dynamic Status Feedback Banner (Loading / Error / Setup Notice) -->
+        <div id="publicRecordsStateBanner" class="state-banner" hidden></div>
+
+        <!-- Vertical Applicant Groups -->
+        <div id="applicantGroupsContainer" class="applicant-groups">
+          <!-- Group A: Confirmed Applicants -->
+          <section class="status-group status-group-confirmed" id="groupConfirmed" aria-labelledby="headingConfirmed">
+            <div class="status-group-header">
+              <div class="group-heading-wrap">
+                <h3 id="headingConfirmed" class="status-group-title">CONFIRMED APPLICANTS</h3>
+                <span class="group-count tabular-num" id="groupCountConfirmed">0</span>
+              </div>
+              <span class="status-badge status-confirmed">Confirmed</span>
+            </div>
+            <div class="applicant-rows" id="listConfirmed" role="list"></div>
+          </section>
+
+          <!-- Group B: Pending Applicants -->
+          <section class="status-group status-group-pending" id="groupPending" aria-labelledby="headingPending">
+            <div class="status-group-header">
+              <div class="group-heading-wrap">
+                <h3 id="headingPending" class="status-group-title">PENDING APPLICANTS</h3>
+                <span class="group-count tabular-num" id="groupCountPending">0</span>
+              </div>
+              <span class="status-badge status-pending">Pending</span>
+            </div>
+            <div class="applicant-rows" id="listPending" role="list"></div>
+          </section>
+
+          <!-- Group C: Rejected Applicants -->
+          <section class="status-group status-group-rejected" id="groupRejected" aria-labelledby="headingRejected">
+            <div class="status-group-header">
+              <div class="group-heading-wrap">
+                <h3 id="headingRejected" class="status-group-title">REJECTED APPLICANTS</h3>
+                <span class="group-count tabular-num" id="groupCountRejected">0</span>
+              </div>
+              <span class="status-badge status-rejected">Rejected</span>
+            </div>
+            <div class="applicant-rows" id="listRejected" role="list"></div>
+          </section>
+        </div>
+
+        <!-- Empty Search State -->
+        <div id="emptySearchState" class="empty-state" hidden>
+          <p class="empty-state-title">No matching records found</p>
+          <p class="empty-state-copy">Try adjusting your search term or selecting a different status filter.</p>
+          <button type="button" class="btn btn-outline btn-sm" id="resetFiltersBtn">Reset Filters</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+      <div class="container contact-grid">
+        <div class="contact-copy-col">
+          <p class="section-eyebrow">Contact &amp; Inquiries</p>
+          <h2 class="section-title">Reach the portal team</h2>
+          <p class="section-description">
+            Have questions about this independent demonstration portal or how records are displayed? Use the placeholder contact channels below or review the accompanying documentation.
+          </p>
+          <p class="section-note">
+            For official Canadian immigration programs, eligibility, or applications, always visit the official Government of Canada website directly.
+          </p>
+        </div>
+
+        <dl class="contact-list">
+          <div class="contact-item">
+            <dt>General Email (Placeholder)</dt>
+            <dd>info@canada-portal-demo.example</dd>
+          </div>
+          <div class="contact-item">
+            <dt>Records Support (Placeholder)</dt>
+            <dd>support@canada-portal-demo.example</dd>
+          </div>
+          <div class="contact-item">
+            <dt>Mailing Reference (Placeholder)</dt>
+            <dd>100 Confederation Way, Ottawa, ON K1A 0A0, Canada</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <!-- Applicant Details Modal -->
+  <div class="modal-backdrop" id="applicantModalBackdrop" hidden>
+    <div
+      class="modal-dialog"
+      id="applicantModalDialog"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modalApplicantName"
+    >
+      <div class="modal-header">
+        <div>
+          <p class="modal-eyebrow">Demonstration Applicant Record</p>
+          <h2 id="modalApplicantName" class="modal-title">Applicant Name</h2>
+        </div>
+        <button type="button" class="modal-close-btn" id="closeApplicantModalBtn" aria-label="Close applicant details">
+          ×
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-profile-strip">
+          <div class="modal-avatar-wrap" id="modalAvatarWrap"></div>
+          <div class="modal-profile-meta">
+            <div class="modal-ref-line">
+              <span class="meta-label">Reference Number</span>
+              <span id="modalRefNumber" class="mono-value"></span>
+            </div>
+            <div id="modalStatusBadgeWrap"></div>
+          </div>
+        </div>
+
+        <dl class="details-definition-grid">
+          <div class="detail-row">
+            <dt>Full Name</dt>
+            <dd id="detailFullName"></dd>
+          </div>
+          <div class="detail-row">
+            <dt>Application Reference Number</dt>
+            <dd id="detailRefNumber" class="mono-value"></dd>
+          </div>
+          <div class="detail-row">
+            <dt>Application Category</dt>
+            <dd id="detailCategory"></dd>
+          </div>
+          <div class="detail-row">
+            <dt>Age</dt>
+            <dd id="detailAge" class="tabular-num"></dd>
+          </div>
+          <div class="detail-row">
+            <dt>Passport Information (Masked)</dt>
+            <dd id="detailPassport" class="mono-value"></dd>
+          </div>
+          <div class="detail-row">
+            <dt>Phone Number</dt>
+            <dd id="detailPhone" class="private-value">Private Information</dd>
+          </div>
+          <div class="detail-row">
+            <dt>Location</dt>
+            <dd id="detailLocation"></dd>
+          </div>
+          <div class="detail-row">
+            <dt>Application Status</dt>
+            <dd id="detailStatus"></dd>
+          </div>
+          <div class="detail-row">
+            <dt>Submission Date</dt>
+            <dd id="detailSubmissionDate" class="tabular-num"></dd>
+          </div>
+          <div class="detail-row">
+            <dt>Last Status Update</dt>
+            <dd id="detailUpdatedAt" class="tabular-num"></dd>
+          </div>
+        </dl>
+
+        <p class="modal-disclaimer">
+          This record is part of an independent application-status demonstration database and does not represent an official Government of Canada immigration decision.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Legal / Policy Info Modal (Privacy Policy & Terms) -->
+  <div class="modal-backdrop" id="policyModalBackdrop" hidden>
+    <div class="modal-dialog modal-dialog-sm" role="dialog" aria-modal="true" aria-labelledby="policyModalTitle">
+      <div class="modal-header">
+        <h2 id="policyModalTitle" class="modal-title">Privacy Policy</h2>
+        <button type="button" class="modal-close-btn" id="closePolicyModalBtn" aria-label="Close notice">
+          ×
+        </button>
+      </div>
+      <div class="modal-body policy-body" id="policyModalContent"></div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <div class="footer-brand-lockup">
+            <svg class="flag-icon-footer" viewBox="0 0 64 32" aria-hidden="true">
+              <rect x="0" y="0" width="16" height="32" fill="#D80621"></rect>
+              <rect x="16" y="0" width="32" height="32" fill="#FFFFFF"></rect>
+              <rect x="48" y="0" width="16" height="32" fill="#D80621"></rect>
+              <path
+                fill="#D80621"
+                d="M32 5.2L30.2 9.4l-1.9-.9.8 5.2-3.4-2.9-.8 1.5-2.7-.8.9 2.9-1.2.8 4.2 3.4-.5 1.5 5.4-.5-.3 5.2h1.6l-.3-5.2 5.4.5-.5-1.5 4.2-3.4-1.2-.8.9-2.9-2.7.8-.8-1.5-3.4 2.9.8-5.2-1.9.9L32 5.2z"
+              ></path>
+            </svg>
+            <span class="footer-brand-name">Canada Portal</span>
+          </div>
+          <p class="footer-about">
+            An independent Canada-inspired application status demonstration platform backed by Supabase PostgreSQL, Row Level Security, and Storage.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Canada</a></li>
+            <li><a href="#cities">Canadian Cities</a></li>
+            <li><a href="#status">Application Status</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Contact (Placeholders)</h3>
+          <ul class="footer-links footer-contact-text">
+            <li>info@canada-portal-demo.example</li>
+            <li>support@canada-portal-demo.example</li>
+            <li>Ottawa, Ontario, Canada</li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Policies</h3>
+          <ul class="footer-links">
+            <li><button type="button" class="footer-link-btn" id="openPrivacyBtn">Privacy Policy</button></li>
+            <li><button type="button" class="footer-link-btn" id="openTermsBtn">Terms and Conditions</button></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-disclaimer">
+          <strong>Independent Demonstration Disclaimer:</strong> Not affiliated with, endorsed by, or operated by the Government of Canada or Immigration, Refugees and Citizenship Canada (IRCC). All displayed records are demonstration entries.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Official Supabase JS v2 Browser CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="./js/supabase-config.js"></script>
+  <script src="./js/applicants.js"></script>
+  <script src="./js/main.js"></script>
+</body>
+</html>
